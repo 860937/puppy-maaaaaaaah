@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A cinematic floral birthday celebration crafted with love for Papima (Puppy Ma)." />
+  <title>Happy Birthday Papima 💜 | Puppy Ma</title>
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%233b0764'/%3E%3Cpath d='M32 14c5 8 12 12 12 19a12 12 0 1 1-24 0c0-7 7-11 12-19z' fill='%23e9d5ff'/%3E%3Ccircle cx='32' cy='34' r='5' fill='%237c3aed'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Great Vibes & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       REUSABLE FLORAL SVG SPRITE DEFINITIONS (hidden)
+       ========================================================= -->
+  <svg class="svg-sprite" aria-hidden="true" width="0" height="0" focusable="false">
+    <defs>
+      <!-- Lavender Sprig -->
+      <g id="flower-lavender" viewBox="0 0 64 64">
+        <path d="M32 58 Q30 34 32 10" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" />
+        <ellipse cx="32" cy="11" rx="4.5" ry="7" fill="#e9d5ff" />
+        <ellipse cx="25" cy="19" rx="4.5" ry="6.5" transform="rotate(-24 25 19)" fill="#d8b4fe" />
+        <ellipse cx="39" cy="19" rx="4.5" ry="6.5" transform="rotate(24 39 19)" fill="#d8b4fe" />
+        <ellipse cx="24" cy="29" rx="5" ry="6.8" transform="rotate(-26 24 29)" fill="#c084fc" />
+        <ellipse cx="40" cy="29" rx="5" ry="6.8" transform="rotate(26 40 29)" fill="#c084fc" />
+        <ellipse cx="25" cy="39" rx="4.8" ry="6.5" transform="rotate(-22 25 39)" fill="#a855f7" />
+        <ellipse cx="39" cy="39" rx="4.8" ry="6.5" transform="rotate(22 39 39)" fill="#a855f7" />
+      </g>
+
+      <!-- Elegant Lily -->
+      <g id="flower-lily" viewBox="0 0 64 64">
+        <path d="M32 6 C37 16 37 25 32 32 C27 25 27 16 32 6 Z" fill="#f3e8ff" />
+        <path d="M32 58 C27 48 27 39 32 32 C37 39 37 48 32 58 Z" fill="#e9d5ff" />
+        <path d="M6 32 C16 27 25 27 32 32 C25 37 16 37 6 32 Z" fill="#e9d5ff" />
+        <path d="M58 32 C48 37 39 37 32 32 C39 27 48 27 58 32 Z" fill="#f3e8ff" />
+        <path d="M13 13 C22 15 28 22 32 32 C22 28 15 22 13 13 Z" fill="#d8b4fe" />
+        <path d="M51 51 C42 49 36 42 32 32 C42 36 49 42 51 51 Z" fill="#d8b4fe" />
+        <path d="M51 13 C49 22 42 28 32 32 C36 22 42 15 51 13 Z" fill="#c4b5fd" />
+        <path d="M13 51 C15 42 22 36 32 32 C28 42 22 49 13 51 Z" fill="#c4b5fd" />
+        <circle cx="32" cy="32" r="5" fill="#fde047" />
+      </g>
+
+      <!-- Layered Rose -->
+      <g id="flower-rose" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="22" fill="#9333ea" opacity="0.7" />
+        <path d="M16 26 C18 14 46 14 48 26 C52 38 42 50 32 50 C22 50 12 38 16 26 Z" fill="#a855f7" />
+        <path d="M21 26 C23 18 41 18 43 26 C45 36 38 44 32 44 C26 44 19 36 21 26 Z" fill="#c084fc" />
+        <path d="M26 28 C27 23 37 23 38 28 C39 34 35 38 32 38 C29 38 25 34 26 28 Z" fill="#e9d5ff" />
+        <circle cx="32" cy="30" r="4" fill="#faf5ff" />
+      </g>
+
+      <!-- Cherry Blossom -->
+      <g id="flower-blossom" viewBox="0 0 64 64">
+        <path d="M32 32 C24 18 26 8 32 10 C38 8 40 18 32 32 Z" fill="#fae8ff" />
+        <path d="M32 32 C46 24 56 26 54 32 C56 38 46 40 32 32 Z" fill="#f5d0fe" />
+        <path d="M32 32 C40 46 38 56 32 54 C26 56 24 46 32 32 Z" fill="#fae8ff" />
+        <path d="M32 32 C18 40 8 38 10 32 C8 26 18 24 32 32 Z" fill="#f5d0fe" />
+        <path d="M32 32 C16 20 14 12 20 12 C25 11 28 20 32 32 Z" fill="#e9d5ff" opacity="0.85" />
+        <circle cx="32" cy="32" r="4.5" fill="#c026d3" />
+        <circle cx="32" cy="32" r="2" fill="#fde047" />
+      </g>
+
+      <!-- Corner Floral Ornament -->
+      <g id="floral-corner" viewBox="0 0 120 120">
+        <path d="M8 108 C14 62 28 28 108 10" stroke="#c4b5fd" stroke-width="2" fill="none" opacity="0.7" />
+        <path d="M18 96 Q44 74 52 46" stroke="#a78bfa" stroke-width="1.5" fill="none" opacity="0.6" />
+        <use href="#flower-rose" x="4" y="4" width="42" height="42" />
+        <use href="#flower-blossom" x="42" y="2" width="32" height="32" />
+        <use href="#flower-lavender" x="2" y="42" width="34" height="46" />
+        <use href="#flower-lily" x="72" y="0" width="28" height="28" />
+      </g>
+
+      <!-- Floral Section Divider -->
+      <g id="floral-divider-svg" viewBox="0 0 420 56">
+        <path d="M10 28 Q110 12 180 28" stroke="url(#divGrad)" stroke-width="1.6" fill="none" />
+        <path d="M410 28 Q310 12 240 28" stroke="url(#divGrad)" stroke-width="1.6" fill="none" />
+        <use href="#flower-lavender" x="148" y="6" width="30" height="42" />
+        <use href="#flower-lily" x="190" y="8" width="40" height="40" />
+        <use href="#flower-lavender" x="242" y="6" width="30" height="42" />
+        <circle cx="110" cy="24" r="3" fill="#e9d5ff" />
+        <circle cx="310" cy="24" r="3" fill="#e9d5ff" />
+      </g>
+
+      <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0" />
+        <stop offset="50%" stop-color="#e9d5ff" stop-opacity="0.95" />
+        <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Subtle repeating floral background layer -->
+  <div class="floral-bg-pattern" aria-hidden="true"></div>
+
+  <!-- Global interactive canvases & custom cursor -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+  <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+  <canvas id="cursor-canvas" aria-hidden="true"></canvas>
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true"></div>
+
+  <!-- Background Audio Element (with Web Audio synthesizer fallback) -->
+  <audio id="bg-music" loop preload="none">
+    <source src="assets/birthday-melody.wav" type="audio/wav" />
+  </audio>
+
+  <!-- Floating Controls (Theme Toggle, Music Toggle, Preview Switcher) -->
+  <aside class="floating-controls" aria-label="Experience controls">
+    <button
+      id="theme-toggle"
+      class="ctrl-pill magnetic"
+      type="button"
+      aria-label="Toggle purple color theme"
+      title="Switch Purple Palette"
+    >
+      <span class="ctrl-icon" aria-hidden="true">🎨</span>
+      <span class="ctrl-label" id="theme-label">Amethyst</span>
+    </button>
+
+    <button
+      id="music-toggle"
+      class="ctrl-pill magnetic"
+      type="button"
+      aria-label="Play or pause birthday music"
+      aria-pressed="false"
+      title="Play / Pause Music"
+    >
+      <span class="ctrl-icon" id="music-icon" aria-hidden="true">🎵</span>
+      <span class="ctrl-label" id="music-label">Play Music</span>
+    </button>
+
+    <!-- Preview mode tester bar (controlled via CONFIG.showPreviewBar) -->
+    <div id="preview-bar" class="preview-bar" role="group" aria-label="Date mode preview switcher">
+      <span class="preview-title">Preview:</span>
+      <button type="button" class="preview-btn" data-preview="auto">Auto</button>
+      <button type="button" class="preview-btn" data-preview="before">Before</button>
+      <button type="button" class="preview-btn" data-preview="birthday">Birthday</button>
+      <button type="button" class="preview-btn" data-preview="belated">Belated</button>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       1. LOADING SCREEN (Blooming SVG Flower + Progress Bar)
+       ========================================================= -->
+  <section id="loading-screen" class="overlay-screen active" aria-label="Loading celebration">
+    <div class="loading-card glass-card">
+      <div class="bloom-loader" aria-hidden="true">
+        <svg viewBox="0 0 160 160" class="bloom-svg">
+          <g class="bloom-petals" transform="translate(80,80)">
+            <ellipse class="petal p1" cx="0" cy="-34" rx="14" ry="30" />
+            <ellipse class="petal p2" cx="0" cy="-34" rx="14" ry="30" transform="rotate(45)" />
+            <ellipse class="petal p3" cx="0" cy="-34" rx="14" ry="30" transform="rotate(90)" />
+            <ellipse class="petal p4" cx="0" cy="-34" rx="14" ry="30" transform="rotate(135)" />
+            <ellipse class="petal p5" cx="0" cy="-34" rx="14" ry="30" transform="rotate(180)" />
+            <ellipse class="petal p6" cx="0" cy="-34" rx="14" ry="30" transform="rotate(225)" />
+            <ellipse class="petal p7" cx="0" cy="-34" rx="14" ry="30" transform="rotate(270)" />
+            <ellipse class="petal p8" cx="0" cy="-34" rx="14" ry="30" transform="rotate(315)" />
+            <circle class="bloom-core" cx="0" cy="0" r="14" />
+          </g>
+        </svg>
+      </div>
+      <h2 class="script-title loading-heading">Blooming a Surprise...</h2>
+      <p class="loading-subtitle">Preparing lavender petals &amp; birthday magic for <span class="js-name">Papima</span></p>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="loading-progressbar">
+        <div class="progress-fill" id="loading-fill"></div>
+      </div>
+      <span class="progress-percent" id="loading-percent">0%</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DATE MODE 1: BEFORE BIRTHDAY (Locked Countdown Screen)
+       ========================================================= -->
+  <section id="countdown-lock-screen" class="overlay-screen" aria-label="Birthday countdown lock screen" hidden>
+    <div class="lock-card glass-card tilt-card">
+      <svg class="corner-ornament tl" aria-hidden="true"><use href="#floral-corner" /></svg>
+      <svg class="corner-ornament tr" aria-hidden="true"><use href="#floral-corner" /></svg>
+      <svg class="corner-ornament bl" aria-hidden="true"><use href="#floral-corner" /></svg>
+      <svg class="corner-ornament br" aria-hidden="true"><use href="#floral-corner" /></svg>
+
+      <div class="lock-badge">🔒 Surprise Locked Until <span id="lock-target-date">14 December 2026</span></div>
+      <h1 class="script-title lock-title">Something Magical Awaits, <span class="js-name">Papima</span></h1>
+      <p class="lock-subtitle">Hold tight, <span class="js-nickname">Puppy Ma</span>! Your floral birthday universe unlocks in:</p>
+
+      <div class="countdown-grid" role="timer" aria-live="polite">
+        <div class="cd-box">
+          <span class="cd-num" id="cd-days">00</span>
+          <span class="cd-label">Days</span>
+        </div>
+        <div class="cd-box">
+          <span class="cd-num" id="cd-hours">00</span>
+          <span class="cd-label">Hours</span>
+        </div>
+        <div class="cd-box">
+          <span class="cd-num" id="cd-minutes">00</span>
+          <span class="cd-label">Minutes</span>
+        </div>
+        <div class="cd-box">
+          <span class="cd-num" id="cd-seconds">00</span>
+          <span class="cd-label">Seconds</span>
+        </div>
+      </div>
+
+      <p class="lock-note">💜 Come back on your special day for fireworks, music, 3D cake &amp; heartfelt memories.</p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       2. ENTRANCE GATE (Slide-to-Unlock + Secret Password)
+       ========================================================= -->
+  <section id="entrance-gate" class="overlay-screen" aria-label="Birthday entrance gate" hidden>
+    <div class="gate-card glass-card">
+      <svg class="corner-ornament tl" aria-hidden="true"><use href="#floral-corner" /></svg>
+      <svg class="corner-ornament br" aria-hidden="true"><use href="#floral-corner" /></svg>
+
+      <div class="gate-florals" aria-hidden="true">
+        <svg class="mini-flower"><use href="#flower-lavender" /></svg>
+        <svg class="mini-flower"><use href="#flower-lily" /></svg>
+        <svg class="mini-flower"><use href="#flower-rose" /></svg>
+      </div>
+
+      <p class="gate-kicker">A Special Gift For</p>
+      <h1 class="script-title gate-title"><span class="js-name">Papima</span></h1>
+      <p class="gate-nickname">aka <span class="js-nickname">Puppy Ma</span> 💜</p>
+
+      <!-- Login Form -->
+      <form id="password-form" class="password-box" novalidate>
+        <div class="login-fields">
+          <label for="login-username-input" class="sr-only">Username</label>
+          <input
+            type="text"
+            id="login-username-input"
+            class="gate-input"
+            placeholder="Username"
+            autocomplete="username"
+          />
+          <label for="secret-password-input" class="sr-only">Password</label>
+          <input
+            type="password"
+            id="secret-password-input"
+            class="gate-input"
+            placeholder="Password"
+            autocomplete="current-password"
+          />
+          <button type="submit" class="btn-primary login-btn magnetic">Login &amp; Unlock ✨</button>
+        </div>
+        <div class="gate-meta">
+          <button type="button" id="hint-btn" class="text-link">Need a hint?</button>
+          <span id="password-hint" class="hint-text" hidden></span>
+        </div>
+        <p id="password-error" class="error-text" role="alert" aria-live="assertive"></p>
+      </form>
+
+      <div id="gate-or-divider" class="gate-or"><span>or slide to enter</span></div>
+
+      <!-- Slide to Unlock -->
+      <div id="slide-unlock-wrap" class="slide-wrap">
+        <div class="slide-track" id="slide-track" role="slider" tabindex="0" aria-label="Slide right to unlock birthday celebration" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span class="slide-label" id="slide-label">Slide to Bloom &amp; Unlock 🌸</span>
+          <div class="slide-fill" id="slide-fill"></div>
+          <div class="slide-thumb" id="slide-thumb" aria-hidden="true">💜</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN BIRTHDAY EXPERIENCE
+       ========================================================= -->
+  <main id="main-experience" hidden>
+    <!-- Belated Birthday Banner (auto-visible only in belated mode) -->
+    <div id="belated-banner" class="belated-banner" role="status" hidden>
+      <div class="belated-inner">
+        <span class="belated-badge" id="belated-days-badge">Belated Celebration</span>
+        <p class="belated-apology" id="belated-apology-text">
+          Sorry I'm a little late, but my love for you is always on time 💜
+        </p>
+      </div>
+    </div>
+
+    <!-- =====================================================
+         3. HERO SECTION (Parallax, Balloons, Petals, Typewriter)
+         ===================================================== -->
+    <header id="hero" class="hero-section">
+      <!-- Parallax layers -->
+      <div class="parallax-layer layer-glow" data-depth="0.15" aria-hidden="true"></div>
+      <div class="parallax-layer layer-stars" data-depth="0.3" aria-hidden="true"></div>
+      <div class="parallax-layer layer-florals" data-depth="0.45" aria-hidden="true">
+        <svg class="hero-corner tl"><use href="#floral-corner" /></svg>
+        <svg class="hero-corner tr"><use href="#floral-corner" /></svg>
+        <svg class="hero-corner bl"><use href="#floral-corner" /></svg>
+        <svg class="hero-corner br"><use href="#floral-corner" /></svg>
+      </div>
+
+      <!-- Interactive floating balloons -->
+      <div id="balloons-layer" class="balloons-layer" aria-hidden="true"></div>
+
+      <div class="hero-content glass-card">
+        <div class="hero-floral-crown" aria-hidden="true">
+          <svg class="crown-flower"><use href="#flower-lavender" /></svg>
+          <svg class="crown-flower center"><use href="#flower-lily" /></svg>
+          <svg class="crown-flower"><use href="#flower-rose" /></svg>
+          <svg class="crown-flower"><use href="#flower-blossom" /></svg>
+        </div>
+
+        <p class="hero-eyebrow" id="hero-mode-pill">Today We Celebrate You</p>
+        <h1 class="script-title hero-title" aria-live="polite">
+          <span id="hero-typewriter"></span><span class="cursor-caret" aria-hidden="true">|</span>
+        </h1>
+        <p class="hero-subtitle">
+          For my irreplaceable best friend, <span class="nickname-highlight js-nickname">Puppy Ma</span>
+        </p>
+        <p id="hero-belated-sub" class="hero-belated-sub" hidden></p>
+
+        <!-- 4. SURPRISE BUTTON + MUSIC TOGGLE -->
+        <div class="hero-actions">
+          <button id="surprise-btn" class="btn-primary btn-lg magnetic" type="button">
+            ✨ Launch Birthday Surprise
+          </button>
+          <button id="hero-music-btn" class="btn-secondary magnetic" type="button">
+            🎵 Play Birthday Song
+          </button>
+        </div>
+
+        <a href="#level-up" class="scroll-cue" aria-label="Scroll down to explore">
+          <span>Scroll into the garden</span>
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </header>
+
+    <div class="floral-divider" aria-hidden="true">
+      <svg><use href="#floral-divider-svg" /></svg>
+    </div>
+
+    <!-- =====================================================
+         5. AGE "LEVEL UP" COUNTER
+         ===================================================== -->
+    <section id="level-up" class="section reveal-section" aria-labelledby="levelup-heading">
+      <div class="container">
+        <div class="section-header">
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-blossom" /></svg>
+          <h2 id="levelup-heading" class="script-title section-title">New Chapter Unlocked</h2>
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-blossom" /></svg>
+        </div>
+
+        <div class="levelup-card glass-card tilt-card">
+          <svg class="corner-ornament tl" aria-hidden="true"><use href="#floral-corner" /></svg>
+          <svg class="corner-ornament br" aria-hidden="true"><use href="#floral-corner" /></svg>
+
+          <div class="levelup-badge">✨ LEVEL UP ACHIEVED ✨</div>
+          <div class="level-display">
+            <span class="level-word">LVL</span>
+            <span class="level-number" id="age-counter">0</span>
+          </div>
+          <p class="levelup-caption">
+            Years of radiating kindness, laughter, and unforgettable warmth, <strong class="js-nickname">Puppy Ma</strong>!
+          </p>
+
+          <div class="xp-bar-wrap" aria-label="Birthday experience progress bar">
+            <div class="xp-bar-labels">
+              <span>Sweetness &amp; Grace</span>
+              <span id="xp-percent-label">100% MAXED</span>
+            </div>
+            <div class="xp-track">
+              <div class="xp-fill" id="xp-fill"></div>
+            </div>
+          </div>
+
+          <div class="stats-pills">
+            <span class="stat-pill">💜 Kindness: ∞</span>
+            <span class="stat-pill">🌸 Glow: 1000%</span>
+            <span class="stat-pill">👑 Best Friend Rank: S+</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="floral-divider" aria-hidden="true">
+      <svg><use href="#floral-divider-svg" /></svg>
+    </div>
+
+    <!-- =====================================================
+         6. INTERACTIVE 3D BIRTHDAY CAKE (Mic Blow + Click Fallback)
+         ===================================================== -->
+    <section id="cake-section" class="section reveal-section" aria-labelledby="cake-heading">
+      <div class="container">
+        <div class="section-header">
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-rose" /></svg>
+          <h2 id="cake-heading" class="script-title section-title">Make a Birthday Wish</h2>
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-rose" /></svg>
+        </div>
+        <p class="section-subtitle">
+          Close your eyes, make your sweetest wish, and blow into your mic — or tap the cake!
+        </p>
+
+        <div class="cake-stage glass-card">
+          <div class="cake-3d-wrapper" id="cake-interactive" role="button" tabindex="0" aria-label="Interactive birthday cake. Click to blow out candles">
+            <div class="cake-3d">
+              <!-- Candles -->
+              <div class="candles-row" id="candles-row">
+                <div class="candle">
+                  <div class="flame" aria-hidden="true"></div>
+                  <div class="smoke" aria-hidden="true"></div>
+                </div>
+                <div class="candle candle-tall">
+                  <div class="flame" aria-hidden="true"></div>
+                  <div class="smoke" aria-hidden="true"></div>
+                </div>
+                <div class="candle">
+                  <div class="flame" aria-hidden="true"></div>
+                  <div class="smoke" aria-hidden="true"></div>
+                </div>
+              </div>
+
+              <!-- Top Tier -->
+              <div class="tier tier-top">
+                <div class="icing-drip"></div>
+                <div class="cake-berries" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+
+              <!-- Middle Tier -->
+              <div class="tier tier-mid">
+                <div class="icing-drip"></div>
+              </div>
+
+              <!-- Bottom Tier -->
+              <div class="tier tier-bottom">
+                <div class="icing-drip"></div>
+              </div>
+
+              <!-- Cake Plate -->
+              <div class="cake-plate"></div>
+            </div>
+          </div>
+
+          <div class="cake-controls">
+            <button id="mic-blow-btn" class="btn-primary magnetic" type="button">
+              🎤 Blow Into Mic
+            </button>
+            <button id="click-blow-btn" class="btn-secondary magnetic" type="button">
+              💨 Tap to Blow Candles
+            </button>
+            <button id="relight-btn" class="btn-ghost" type="button" hidden>
+              🔥 Relight Candles
+            </button>
+          </div>
+
+          <div id="mic-meter-wrap" class="mic-meter-wrap" hidden>
+            <span class="mic-status" id="mic-status">Listening for your breath...</span>
+            <div class="mic-bar-track">
+              <div class="mic-bar-fill" id="mic-bar-fill"></div>
+            </div>
+          </div>
+
+          <p id="cake-wish-result" class="wish-result" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="floral-divider" aria-hidden="true">
+      <svg><use href="#floral-divider-svg" /></svg>
+    </div>
+
+    <!-- =====================================================
+         7. HEARTFELT LETTER (Scroll-Triggered Typewriter)
+         ===================================================== -->
+    <section id="letter-section" class="section reveal-section" aria-labelledby="letter-heading">
+      <div class="container">
+        <div class="section-header">
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-lily" /></svg>
+          <h2 id="letter-heading" class="script-title section-title">A Letter From My Heart</h2>
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-lily" /></svg>
+        </div>
+
+        <article class="letter-card glass-card">
+          <svg class="corner-ornament tl" aria-hidden="true"><use href="#floral-corner" /></svg>
+          <svg class="corner-ornament tr" aria-hidden="true"><use href="#floral-corner" /></svg>
+          <svg class="corner-ornament bl" aria-hidden="true"><use href="#floral-corner" /></svg>
+          <svg class="corner-ornament br" aria-hidden="true"><use href="#floral-corner" /></svg>
+
+          <div class="letter-wax-seal" aria-hidden="true">💜</div>
+          <div id="letter-body" class="letter-body" aria-live="polite"></div>
+          <div class="letter-footer">
+            <button id="skip-letter-btn" class="text-link" type="button">Reveal full letter</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="floral-divider" aria-hidden="true">
+      <svg><use href="#floral-divider-svg" /></svg>
+    </div>
+
+    <!-- =====================================================
+         9. "REASONS I LOVE YOU" (3D Flip Cards)
+         ===================================================== -->
+    <section id="reasons-section" class="section reveal-section" aria-labelledby="reasons-heading">
+      <div class="container">
+        <div class="section-header">
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-rose" /></svg>
+          <h2 id="reasons-heading" class="script-title section-title">Reasons I Adore You</h2>
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-rose" /></svg>
+        </div>
+        <p class="section-subtitle">Tap or click each blossom card to reveal a reason</p>
+
+        <div id="reasons-grid" class="reasons-grid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <div class="floral-divider" aria-hidden="true">
+      <svg><use href="#floral-divider-svg" /></svg>
+    </div>
+
+    <!-- =====================================================
+         10. MEMORY TIMELINE (Vertical Animated Timeline)
+         ===================================================== -->
+    <section id="timeline-section" class="section reveal-section" aria-labelledby="timeline-heading">
+      <div class="container">
+        <div class="section-header">
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-blossom" /></svg>
+          <h2 id="timeline-heading" class="script-title section-title">Our Garden of Moments</h2>
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-blossom" /></svg>
+        </div>
+
+        <div id="timeline-list" class="timeline-list">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <div class="floral-divider" aria-hidden="true">
+      <svg><use href="#floral-divider-svg" /></svg>
+    </div>
+
+    <!-- =====================================================
+         11. MINI GAME ("Catch the Falling Flowers")
+         ===================================================== -->
+    <section id="game-section" class="section reveal-section" aria-labelledby="game-heading">
+      <div class="container">
+        <div class="section-header">
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-lily" /></svg>
+          <h2 id="game-heading" class="script-title section-title">Catch the Falling Flowers</h2>
+          <svg class="header-flower" aria-hidden="true"><use href="#flower-lily" /></svg>
+        </div>
+        <p class="section-subtitle">
+          Move your lavender basket (mouse, touch, or ← → keys). Catch <strong id="game-target-label">15</strong> blooms to unlock a secret note!
+        </p>
+
+        <div class="game-card glass-card">
+          <div class="game-hud">
+            <span class="hud-pill">🌸 Score: <strong id="game-score">0</strong> / <span id="game-goal">15</span></span>
+            <span class="hud-pill">💜 Lives: <strong id="game-lives">3</strong></span>
+            <button id="game-start-btn" class="btn-primary btn-sm magnetic" type="button">Start Game</button>
+          </div>
+
+          <div class="game-canvas-wrap">
+            <canvas id="flower-game-canvas" width="640" height="380" aria-label="Catch the falling flowers mini game"></canvas>
+            <div id="game-overlay" class="game-overlay">
+              <div id="game-overlay-content">
+                <h3 class="script-title game-overlay-title">Ready to Bloom?</h3>
+                <p id="game-overlay-msg">Catch lavender, roses &amp; golden lilies (+3). Avoid stormy thorns!</p>
+                <button id="game-play-btn" class="btn-primary magnetic" type="button">Play Now 🌸</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="floral-divider" aria-hidden="true">
+      <svg><use href="#floral-divider-svg" /></svg>
+    </div>
+
+    <!-- =====================================================
+         12. CLOSING SECTION ("With love, [My Name]" + Heart + Finale)
+         ===================================================== -->
+    <footer id="closing-section" class="section closing-section reveal-section">
+      <div class="container">
+        <div class="closing-card glass-card">
+          <svg class="corner-ornament tl" aria-hidden="true"><use href="#floral-corner" /></svg>
+          <svg class="corner-ornament tr" aria-hidden="true"><use href="#floral-corner" /></svg>
+          <svg class="corner-ornament bl" aria-hidden="true"><use href="#floral-corner" /></svg>
+          <svg class="corner-ornament br" aria-hidden="true"><use href="#floral-corner" /></svg>
+
+          <div class="pulsing-heart-wrap" aria-hidden="true">
+            <div class="heart-halo"></div>
+            <svg class="pulsing-heart" viewBox="0 0 64 64">
+              <path d="M32 56 C32 56 8 40 8 22 C8 13 15 7 23 7 C28 7 31 10 32 13 C33 10 36 7 41 7 C49 7 56 13 56 22 C56 40 32 56 32 56 Z" />
+            </svg>
+          </div>
+
+          <h2 class="script-title closing-title">Forever Grateful For You</h2>
+          <p class="closing-message" id="closing-message">
+            May your year bloom brighter than every lavender field and shine as warmly as your heart.
+          </p>
+          <p class="closing-signature">With love, <span id="sender-name-el">[My Name]</span> 💜</p>
+
+          <button id="finale-fireworks-btn" class="btn-primary btn-lg magnetic" type="button">
+            🎆 Launch Grand Fireworks Finale
+          </button>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
